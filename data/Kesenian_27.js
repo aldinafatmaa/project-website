@@ -1,0 +1,1 @@
+var json_Kesenian_27 = {"type":"FeatureCollection","name":"Kesenian_27","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","nama":"Hanon Galery","kategori":"Gallery seni"},"geometry":{"type":"Point","coordinates":[109.21421568606084,-7.448043096552504]}}]}

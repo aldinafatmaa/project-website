@@ -1,0 +1,1 @@
+var json_RumahRW_18 = {"type":"FeatureCollection","name":"RumahRW_18","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","Nama":"Bapak Yudha"},"geometry":{"type":"Point","coordinates":[109.223838296447099,-7.447392628145807]}}]}

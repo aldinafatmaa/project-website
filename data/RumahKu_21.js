@@ -1,0 +1,1 @@
+var json_RumahKu_21 = {"type":"FeatureCollection","name":"RumahKu_21","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"3","Nama":"Rumah Aldina"},"geometry":{"type":"Point","coordinates":[109.224291096123153,-7.445052289985813]}}]}

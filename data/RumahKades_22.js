@@ -1,0 +1,1 @@
+var json_RumahKades_22 = {"type":"FeatureCollection","name":"RumahKades_22","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"2","Nama":"Ibu Parminah"},"geometry":{"type":"Point","coordinates":[109.217818680258816,-7.439289385018761]}}]}
